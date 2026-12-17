@@ -5,7 +5,8 @@ I used Wireshark in my Kali Linux lab to record what happens when I load example
 ## 1. Finding the address (DNS)
 ![DNS lookup](1-dns.png)
 
-Kali asked the DNS server for the address of example.com. The server answered with IP addresses, including 172.66.147.243.
+Kali asked the DNS server for the address of example.com. The server answered with both IPv4 addresses, like 172.66.147.243, and IPv6 addresses. 
+Kali used IPv6 to connect.
 
 ## 2. Saying hello (TCP handshake)
 ![TCP handshake](2-handshake.png)
